@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>L.c.D. Si-Li-FUS Terminal</title>
+    <style>
+        body {
+            background-color: black;
+            color: #00ffcc;
+            font-family: monospace;
+            text-align: center;
+            padding-top: 100px;
+        }
+        input, button {
+            background: black;
+            border: 1px solid #00ffcc;
+            color: #00ffcc;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Si-Li-FUS ACCESS TERMINAL</h2>
+<p>Enter access code:</p>
+
+<input type="password" id="pass">
+<button onclick="check()">ENTER</button>
+
+<p id="msg"></p>
+
+<div id="content" style="display:none;">
+    <h1>ACCESS GRANTED</h1>
+    <p>Welcome to Si-Li-FUS database</p>
+</div>
+
+<div id="content" style="display:none;">
+    <h1>ACCESS GRANTED</h1>
+    <img src="Si-Li-FUS" width="300">
+    <p>Welcome to Si-Li-FUS database</p>
+</div>
+
+<script>
+function check() {
+    let password = document.getElementById("pass").value;
+
+    if(password === "1748") {
+        document.getElementById("msg").innerHTML = "ACCESS GRANTED";
+        document.getElementById("content").style.display = "block";
+    } else {
+        document.getElementById("msg").innerHTML = "ACCESS DENIED";
+    }
+}
+</script>
+
+</body>
+</html>
